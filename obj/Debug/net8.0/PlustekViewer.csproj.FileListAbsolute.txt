@@ -1,0 +1,14 @@
+D:\PlustekViewer\bin\Debug\net8.0\PlustekViewer.exe
+D:\PlustekViewer\bin\Debug\net8.0\PlustekViewer.deps.json
+D:\PlustekViewer\bin\Debug\net8.0\PlustekViewer.runtimeconfig.json
+D:\PlustekViewer\bin\Debug\net8.0\PlustekViewer.dll
+D:\PlustekViewer\bin\Debug\net8.0\PlustekViewer.pdb
+D:\PlustekViewer\obj\Debug\net8.0\PlustekViewer.GeneratedMSBuildEditorConfig.editorconfig
+D:\PlustekViewer\obj\Debug\net8.0\PlustekViewer.AssemblyInfoInputs.cache
+D:\PlustekViewer\obj\Debug\net8.0\PlustekViewer.AssemblyInfo.cs
+D:\PlustekViewer\obj\Debug\net8.0\PlustekViewer.csproj.CoreCompileInputs.cache
+D:\PlustekViewer\obj\Debug\net8.0\PlustekViewer.dll
+D:\PlustekViewer\obj\Debug\net8.0\refint\PlustekViewer.dll
+D:\PlustekViewer\obj\Debug\net8.0\PlustekViewer.pdb
+D:\PlustekViewer\obj\Debug\net8.0\PlustekViewer.genruntimeconfig.cache
+D:\PlustekViewer\obj\Debug\net8.0\ref\PlustekViewer.dll

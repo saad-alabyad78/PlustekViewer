@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PlustekViewer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\plustek.dashboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:plustek.dashboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\services\\exceldatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:services\\exceldatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\recorddetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:recorddetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\recorddetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:recorddetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\services\\importexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:services\\importexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\models\\importresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:models\\importresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\models\\importsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:models\\importsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\models\\filtercriteria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:models\\filtercriteria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|d:\\plustekviewer\\models\\databaserecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52A6423-2032-4829-92C0-23BBC6498A83}|Plustek.Dashboard.csproj|solutionrelative:models\\databaserecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Plustek.Dashboard.csproj",
+              "DocumentMoniker": "D:\\PlustekViewer\\Plustek.Dashboard.csproj",
+              "RelativeDocumentMoniker": "Plustek.Dashboard.csproj",
+              "ToolTip": "D:\\PlustekViewer\\Plustek.Dashboard.csproj",
+              "RelativeToolTip": "Plustek.Dashboard.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-13T10:44:28.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecordDetailWindow.xaml",
+              "DocumentMoniker": "D:\\PlustekViewer\\RecordDetailWindow.xaml",
+              "RelativeDocumentMoniker": "RecordDetailWindow.xaml",
+              "ToolTip": "D:\\PlustekViewer\\RecordDetailWindow.xaml",
+              "RelativeToolTip": "RecordDetailWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T11:41:21.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\PlustekViewer\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AQIAAHQBAAAAAAAAAAAkwI4BAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:49:01.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\PlustekViewer\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAkwC4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:50:38.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExcelDatabaseService.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\Services\\ExcelDatabaseService.cs",
+              "RelativeDocumentMoniker": "Services\\ExcelDatabaseService.cs",
+              "ToolTip": "D:\\PlustekViewer\\Services\\ExcelDatabaseService.cs",
+              "RelativeToolTip": "Services\\ExcelDatabaseService.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAABsAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:47:38.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RecordDetailWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\RecordDetailWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RecordDetailWindow.xaml.cs",
+              "ToolTip": "D:\\PlustekViewer\\RecordDetailWindow.xaml.cs",
+              "RelativeToolTip": "RecordDetailWindow.xaml.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAqwF0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T11:42:07.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ImportExportService.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\Services\\ImportExportService.cs",
+              "RelativeDocumentMoniker": "Services\\ImportExportService.cs",
+              "ToolTip": "D:\\PlustekViewer\\Services\\ImportExportService.cs",
+              "RelativeToolTip": "Services\\ImportExportService.cs",
+              "ViewState": "AQIAAOQAAAAAAAAAAAAqwPEAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:48:02.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\PlustekViewer\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAkwBMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:51:54.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\PlustekViewer\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\PlustekViewer\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T10:51:30.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ImportResult.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\Models\\ImportResult.cs",
+              "RelativeDocumentMoniker": "Models\\ImportResult.cs",
+              "ToolTip": "D:\\PlustekViewer\\Models\\ImportResult.cs",
+              "RelativeToolTip": "Models\\ImportResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:46:59.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ImportSettings.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\Models\\ImportSettings.cs",
+              "RelativeDocumentMoniker": "Models\\ImportSettings.cs",
+              "ToolTip": "D:\\PlustekViewer\\Models\\ImportSettings.cs",
+              "RelativeToolTip": "Models\\ImportSettings.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:46:42.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FilterCriteria.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\Models\\FilterCriteria.cs",
+              "RelativeDocumentMoniker": "Models\\FilterCriteria.cs",
+              "ToolTip": "D:\\PlustekViewer\\Models\\FilterCriteria.cs",
+              "RelativeToolTip": "Models\\FilterCriteria.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:46:19.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DatabaseRecord.cs",
+              "DocumentMoniker": "D:\\PlustekViewer\\Models\\DatabaseRecord.cs",
+              "RelativeDocumentMoniker": "Models\\DatabaseRecord.cs",
+              "ToolTip": "D:\\PlustekViewer\\Models\\DatabaseRecord.cs",
+              "RelativeToolTip": "Models\\DatabaseRecord.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAE8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:45:43.105Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

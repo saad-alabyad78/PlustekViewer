@@ -1,0 +1,26 @@
+﻿<!-- File: Plustek.Dashboard/Plustek.Dashboard.csproj -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<UseWPF>true</UseWPF>
+		<AssemblyName>Plustek.Dashboard</AssemblyName>
+		<RootNamespace>Plustek.Dashboard</RootNamespace>
+		<Version>1.0.0</Version>
+		<Authors>Plustek</Authors>
+		<Company>Plustek</Company>
+		<Product>Plustek Dashboard</Product>
+		<Description>Syrian ID Database Management Dashboard</Description>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="ClosedXML" Version="0.102.3" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Folder Include="scans\" />
+	</ItemGroup>
+
+</Project>

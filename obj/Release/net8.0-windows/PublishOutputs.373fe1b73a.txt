@@ -1,0 +1,11 @@
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\Plustek.Dashboard.exe
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\Plustek.Dashboard.dll
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\Plustek.Dashboard.deps.json
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\Plustek.Dashboard.runtimeconfig.json
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\Plustek.Dashboard.pdb
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\ClosedXML.dll
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\DocumentFormat.OpenXml.dll
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\ExcelNumberFormat.dll
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\Irony.dll
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\SixLabors.Fonts.dll
+D:\PlustekViewer\bin\Release\net8.0-windows\publish\XLParser.dll
